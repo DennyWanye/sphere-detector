@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+.DS_Store
+.claude/
+
+# Keep the outputs directory structure but ignore its generated contents
+outputs/*
+!outputs/.gitkeep

@@ -1,0 +1,72 @@
+{
+  "inputData/球面检测/有球/WS-563-3401-全3D-20250909_part_002.stp": {
+    "expected_sphere_count": 1,
+    "category": "partial_sphere",
+    "notes": "单个大覆盖球面实例"
+  },
+  "inputData/球面检测/有球/WS-563-3404-全3D-20250915_part_001.stp": {
+    "expected_sphere_count": 3,
+    "category": "multi_sphere",
+    "notes": "3组双面拼接球面实例"
+  },
+  "inputData/球面检测/有球/WS-564-4001 GM1-20251124_part_003.stp": {
+    "expected_sphere_count": 1,
+    "category": "partial_sphere",
+    "notes": "单个部分球面实例"
+  },
+  "benchmark/fixtures/positive_full_sphere.step": {
+    "expected_sphere_count": 1,
+    "category": "standard_sphere",
+    "notes": "合成完整球体正样本"
+  },
+  "benchmark/fixtures/positive_hemisphere.step": {
+    "expected_sphere_count": 1,
+    "category": "hemisphere",
+    "notes": "合成半球正样本"
+  },
+  "benchmark/fixtures/positive_partial_sphere.step": {
+    "expected_sphere_count": 1,
+    "category": "partial_sphere",
+    "notes": "合成部分球正样本"
+  },
+  "benchmark/fixtures/positive_multi_sphere.step": {
+    "expected_sphere_count": 3,
+    "category": "multi_sphere",
+    "notes": "合成多球正样本"
+  },
+  "benchmark/fixtures/negative_box_only.step": {
+    "expected_sphere_count": 0,
+    "category": "no_sphere",
+    "notes": "纯盒体无球面负样本"
+  },
+  "benchmark/fixtures/negative_cylinder_only.step": {
+    "expected_sphere_count": 0,
+    "category": "cylinder_interference",
+    "notes": "纯圆柱负样本"
+  },
+  "benchmark/fixtures/negative_r_angle_torus.step": {
+    "expected_sphere_count": 0,
+    "category": "r_angle_interference",
+    "notes": "环面负样本，近似 R角/倒圆过渡"
+  },
+  "benchmark/fixtures/negative_mechanical_combo.step": {
+    "expected_sphere_count": 0,
+    "category": "mechanical_interference_combo",
+    "notes": "机械风格组合干扰件，包含盒体、圆柱和环面过渡"
+  },
+  "benchmark/fixtures/negative_tiny_spherical_patch.step": {
+    "expected_sphere_count": 0,
+    "category": "fillet_like_interference",
+    "notes": "孤立微小球面片，模拟 fillet-like 干扰"
+  },
+  "benchmark/fixtures/negative_two_disjoint_patches_same_sphere.step": {
+    "expected_sphere_count": 0,
+    "category": "merge_error_interference",
+    "notes": "同心同半径但互不相邻的小球面片，验证不能误合并"
+  },
+  "benchmark/fixtures/negative_non_smooth_patch_cluster.step": {
+    "expected_sphere_count": 0,
+    "category": "non_smooth_sphere_interference",
+    "notes": "不同球心的小球面片簇，模拟非光滑球面结构"
+  }
+}
